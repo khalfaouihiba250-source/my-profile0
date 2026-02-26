@@ -1,0 +1,131 @@
+/* ====== Général ====== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color:rosybrown; #f5f6fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 900px;
+  margin: 30px auto;
+}
+
+/* ====== Cartes ====== */
+.card-white {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* ====== Titres ====== */
+h1 {
+  color: #6c2bd9;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #6c2bd9;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* ====== Texte ====== */
+p {
+  line-height: 1.6;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+/* ====== Image ====== */
+img {
+  border-radius: 10px;
+  margin: 15px 0;
+  object-fit: cover;
+}
+
+/* ====== Bouton ====== */
+.btn-blue {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #6c2bd9;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-blue:hover {
+  background-color: #4a1fb8;
+}
+
+/* ====== Infos ====== */
+.info {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* ====== Ligne ====== */
+hr {
+  border: none;
+  height: 1px;
+  background: #ddd;
+  margin: 30px 0;
+}
+
+/* ====== Réseaux sociaux ====== */
+a {
+  text-decoration: none;
+}
+
+a svg {
+  vertical-align: middle;
+  margin-left: 10px;
+  transition: transform 0.3s;
+}
+
+a svg:hover {
+  transform: scale(1.2);
+}
+/* ===== Instagram Icon ===== */
+.instagram-link {
+  display: inline-block;
+  margin-top: 10px;
+  transition: transform 0.3s ease;
+}
+
+/* SVG default */
+.instagram-link svg {
+  width: 32px;
+  height: 32px;
+  fill: #E1306C;
+  transition: transform 0.3s ease, fill 0.3s ease;
+}
+
+/* Hover effect */
+.instagram-link:hover svg {
+  transform: scale(1.2);
+  fill: #c13584; /* couleur Instagram plus foncée */
+}
